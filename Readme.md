@@ -51,14 +51,6 @@
     alt="GitHub Streak"/>
 </p>
 
-<h2 align="center">📈 Contribution Activity</h2>
-
-<p align="center">
-  <img width="100%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Sarvesh-029&theme=tokyo-night&hide_border=true&area=true"
-    alt="Contribution Activity"/>
-</p>
-
 <hr/>
 
 <h2 align="center">🐍 Contribution Snake</h2>
